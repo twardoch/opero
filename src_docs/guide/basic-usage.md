@@ -22,9 +22,9 @@ def simple_function():
 Opero applies resilience mechanisms in this order:
 
 1. **Cache Check** - Returns cached result if available
-2. **Rate Limiting** - Ensures rate limits are respected
-3. **Retry Logic** - Attempts the operation with retries
-4. **Fallback Logic** - Tries alternative parameters on failure
+1. **Rate Limiting** - Ensures rate limits are respected
+1. **Retry Logic** - Attempts the operation with retries
+1. **Fallback Logic** - Tries alternative parameters on failure
 
 Understanding this order helps you design effective resilient functions.
 
@@ -308,11 +308,11 @@ def function_with_custom_logging(data):
 ## Best Practices Summary
 
 1. **Start Simple**: Begin with basic retry and caching, add features as needed
-2. **Be Specific**: Use specific exception types in `retry_on`
-3. **Cache Wisely**: Set appropriate TTLs based on data freshness needs
-4. **Monitor**: Enable logging during development and debugging
-5. **Test Failures**: Test your fallback and error handling paths
-6. **Document**: Document which parameters can be used for fallbacks
+1. **Be Specific**: Use specific exception types in `retry_on`
+1. **Cache Wisely**: Set appropriate TTLs based on data freshness needs
+1. **Monitor**: Enable logging during development and debugging
+1. **Test Failures**: Test your fallback and error handling paths
+1. **Document**: Document which parameters can be used for fallbacks
 
 ## Next Steps
 

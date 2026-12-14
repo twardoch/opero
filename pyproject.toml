@@ -4,8 +4,8 @@
 # -------------------------
 [build-system]
 requires = [
-    "hatchling>=1.27.0", # Core build backend for Hatch
-    "hatch-vcs>=0.4.0",  # Version Control System plugin for Hatch
+  "hatchling>=1.27.0", # Core build backend for Hatch
+  "hatch-vcs>=0.4.0",  # Version Control System plugin for Hatch
 ]
 build-backend = "hatchling.build"
 
@@ -19,29 +19,29 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
 keywords = [
-    "orchestration",
-    "resilience",
-    "retry",
-    "fallback",
-    "parallel",
-    "concurrency",
-    "rate-limiting",
+  "orchestration",
+  "resilience",
+  "retry",
+  "fallback",
+  "parallel",
+  "concurrency",
+  "rate-limiting",
 ]
 classifiers = [
-    "Development Status :: 4 - Beta",
-    "Programming Language :: Python",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: Implementation :: CPython",
-    "Programming Language :: Python :: Implementation :: PyPy",
+  "Development Status :: 4 - Beta",
+  "Programming Language :: Python",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: Implementation :: CPython",
+  "Programming Language :: Python :: Implementation :: PyPy",
 ]
 dependencies = [
-    "tenacity>=8.0.0",
-    "asynciolimiter>=1.0.0",
-    "twat-cache>=2.3.0",
-    "twat-mp>=2.6.0",
-    "klepto>=0.2.7",
+  "tenacity>=8.0.0",
+  "asynciolimiter>=1.0.0",
+  "twat-cache>=2.3.0",
+  "twat-mp>=2.6.0",
+  "klepto>=0.2.7",
 ]
 
 [[project.authors]]
@@ -55,19 +55,14 @@ Source = "https://github.com/twardoch/opero"
 
 [project.optional-dependencies]
 test = [
-    "pytest>=7.0.0",
-    "pytest-cov>=4.0.0",
-    "pytest-benchmark[histogram]>=4.0.0",
-    "pytest-xdist>=3.5.0",
-    "pytest-asyncio>=0.21.0",
-    "klepto>=0.2.4", # Added for twat-cache optional backend during tests
+  "pytest>=7.0.0",
+  "pytest-cov>=4.0.0",
+  "pytest-benchmark[histogram]>=4.0.0",
+  "pytest-xdist>=3.5.0",
+  "pytest-asyncio>=0.21.0",
+  "klepto>=0.2.4",                      # Added for twat-cache optional backend during tests
 ]
-dev = [
-    "black>=23.1.0",
-    "mypy>=1.0.0",
-    "ruff>=0.1.0",
-    "pre-commit>=3.6.0",
-]
+dev = ["black>=23.1.0", "mypy>=1.0.0", "ruff>=0.1.0", "pre-commit>=3.6.0"]
 pathos = ["pathos>=0.3.0"]
 aiomultiprocess = ["aiomultiprocess>=0.9.0"]
 all = ["pathos>=0.3.0", "aiomultiprocess>=0.9.0"]
@@ -80,9 +75,9 @@ packages = ["src/opero"]
 
 [tool.hatch.envs.hatch-test]
 dependencies = [
-    "pytest-asyncio>=0.21.0",
-    "pytest-benchmark[histogram]>=4.0.0",
-    "klepto>=0.2.4",
+  "pytest-asyncio>=0.21.0",
+  "pytest-benchmark[histogram]>=4.0.0",
+  "klepto>=0.2.4",
 ]
 
 [tool.hatch.envs.default]
@@ -91,12 +86,12 @@ dependencies = ["mypy>=1.0.0", "ruff>=0.1.0"]
 [tool.hatch.envs.test]
 features = ["test"]
 dependencies = [
-    "pytest>=7.0.0",
-    "pytest-cov>=4.0.0",
-    "pytest-asyncio>=0.21.0",
-    "pytest-xdist>=3.5.0",
-    "pytest-benchmark[histogram]>=4.0.0",
-    "klepto>=0.2.4",
+  "pytest>=7.0.0",
+  "pytest-cov>=4.0.0",
+  "pytest-asyncio>=0.21.0",
+  "pytest-xdist>=3.5.0",
+  "pytest-benchmark[histogram]>=4.0.0",
+  "klepto>=0.2.4",
 ]
 
 [tool.hatch.envs.test.scripts]
@@ -121,15 +116,15 @@ all = ["style", "typing"]
 target-version = "py310"
 line-length = 88
 lint.extend-select = [
-    "I",   # isort
-    "N",   # pep8-naming
-    "B",   # flake8-bugbear
-    "RUF", # Ruff-specific rules
+  "I",   # isort
+  "N",   # pep8-naming
+  "B",   # flake8-bugbear
+  "RUF", # Ruff-specific rules
 ]
 lint.ignore = [
-    "ARG001", # Unused function argument
-    "E501",   # Line too long
-    "I001",   # Import block formatting
+  "ARG001", # Unused function argument
+  "E501",   # Line too long
+  "I001",   # Import block formatting
 ]
 
 [tool.ruff.format]
@@ -184,20 +179,18 @@ histogram = true
 storage = "file"
 save-data = true
 compare = [
-    "min",    # Minimum time
-    "max",    # Maximum time
-    "mean",   # Mean time
-    "stddev", # Standard deviation
-    "median", # Median time
-    "iqr",    # Inter-quartile range
-    "ops",    # Operations per second
-    "rounds", # Number of rounds
+  "min",    # Minimum time
+  "max",    # Maximum time
+  "mean",   # Mean time
+  "stddev", # Standard deviation
+  "median", # Median time
+  "iqr",    # Inter-quartile range
+  "ops",    # Operations per second
+  "rounds", # Number of rounds
 ]
 
 [dependency-groups]
-dev = [
-    "mypy>=1.15.0",
-]
+dev = ["mypy>=1.15.0"]
 
 [tool.hatch.version]
 source = "vcs"

@@ -248,21 +248,21 @@ except AllFailedError as e:
 
 ### Common Decorator Parameters
 
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `retries` | int | Number of retry attempts |
-| `backoff_factor` | float | Multiplier for exponential backoff |
-| `retry_on` | Exception | Exceptions that trigger retries |
-| `arg_fallback` | str | Parameter name containing fallback values |
-| `cache` | bool | Enable caching |
-| `cache_ttl` | int | Cache time-to-live in seconds |
-| `rate_limit` | float | Maximum calls per second |
+| Parameter        | Type      | Description                               |
+| ---------------- | --------- | ----------------------------------------- |
+| `retries`        | int       | Number of retry attempts                  |
+| `backoff_factor` | float     | Multiplier for exponential backoff        |
+| `retry_on`       | Exception | Exceptions that trigger retries           |
+| `arg_fallback`   | str       | Parameter name containing fallback values |
+| `cache`          | bool      | Enable caching                            |
+| `cache_ttl`      | int       | Cache time-to-live in seconds             |
+| `rate_limit`     | float     | Maximum calls per second                  |
 
 ### Parallel Processing Modes
 
-| Mode | Use Case |
-|------|----------|
-| `thread` | I/O-bound tasks (API calls, file I/O) |
-| `process` | CPU-bound tasks (computation, data processing) |
-| `async` | Async I/O operations |
-| `async_process` | CPU-intensive async operations |
+| Mode            | Use Case                                       |
+| --------------- | ---------------------------------------------- |
+| `thread`        | I/O-bound tasks (API calls, file I/O)          |
+| `process`       | CPU-bound tasks (computation, data processing) |
+| `async`         | Async I/O operations                           |
+| `async_process` | CPU-intensive async operations                 |

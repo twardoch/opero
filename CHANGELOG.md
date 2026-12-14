@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Fixed
+
 - Removed broken `twat_cache.ucache()` dependency (version `0.0.0` dev install always
   selected `cachetools` backend whose engine class had unimplemented abstract methods).
   Replaced with direct `cachetools.TTLCache` / `cachetools.LRUCache` in `cache.py`.
@@ -30,6 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   values rather than raising, preventing `twat_mp.WorkerError` from escaping.
 
 ### Added
+
 - Initial project structure and core functionality (from original base)
 - Comprehensive documentation structure using mkdocs with mkdocs-material theme:
   - Getting Started guides (installation, quickstart, configuration)
@@ -53,6 +55,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Integration helpers for logging
 
 ### Changed
+
 - **Refactored `src/opero/core/fallback.py`**:
   - Modified `get_fallback_decorator` (both `async_wrapper` and `sync_wrapper`) to correctly implement parameter-based fallbacks.
   - The decorator now iterates through the list of values provided in the function argument specified by `arg_fallback`.
@@ -102,11 +105,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Properly typed kwargs parameters throughout the codebase
 
 ### Fixed
+
 - Corrected the logic for parameter-based fallbacks to use the named argument as the source of multiple values to try, rather than always targeting the first positional argument.
 
 ## [0.1.0] - TBD (Placeholder from original)
 
 ### Added
+
 - Initial release of the `opero` package
 - Core functionality:
   - `@opero` decorator

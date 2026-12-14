@@ -58,20 +58,20 @@ def your_function():
 
 **Parameters:**
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `retries` | `int` | `3` | Number of retry attempts |
-| `backoff_factor` | `float` | `1.5` | Exponential backoff multiplier |
-| `min_delay` | `float` | `0.1` | Minimum delay between retries (seconds) |
-| `max_delay` | `float` | `30.0` | Maximum delay between retries (seconds) |
-| `cache` | `bool` | `False` | Enable result caching |
-| `cache_ttl` | `Optional[int]` | `None` | Cache time-to-live (seconds) |
-| `cache_backend` | `str` | `"memory"` | Cache backend type |
-| `cache_key` | `Optional[Callable]` | `None` | Custom cache key function |
-| `cache_namespace` | `str` | `"opero"` | Cache namespace |
-| `rate_limit` | `Optional[float]` | `None` | Maximum calls per second |
-| `arg_fallback` | `Optional[str]` | `None` | Parameter name for fallback values |
-| `retry_on` | `Union[Exception, Tuple[Exception, ...]]` | `Exception` | Exceptions that trigger retries |
+| Parameter         | Type                                      | Default     | Description                             |
+| ----------------- | ----------------------------------------- | ----------- | --------------------------------------- |
+| `retries`         | `int`                                     | `3`         | Number of retry attempts                |
+| `backoff_factor`  | `float`                                   | `1.5`       | Exponential backoff multiplier          |
+| `min_delay`       | `float`                                   | `0.1`       | Minimum delay between retries (seconds) |
+| `max_delay`       | `float`                                   | `30.0`      | Maximum delay between retries (seconds) |
+| `cache`           | `bool`                                    | `False`     | Enable result caching                   |
+| `cache_ttl`       | `Optional[int]`                           | `None`      | Cache time-to-live (seconds)            |
+| `cache_backend`   | `str`                                     | `"memory"`  | Cache backend type                      |
+| `cache_key`       | `Optional[Callable]`                      | `None`      | Custom cache key function               |
+| `cache_namespace` | `str`                                     | `"opero"`   | Cache namespace                         |
+| `rate_limit`      | `Optional[float]`                         | `None`      | Maximum calls per second                |
+| `arg_fallback`    | `Optional[str]`                           | `None`      | Parameter name for fallback values      |
+| `retry_on`        | `Union[Exception, Tuple[Exception, ...]]` | `Exception` | Exceptions that trigger retries         |
 
 ### `@opmap` - Parallel Processing with Resilience
 
@@ -102,14 +102,14 @@ results = process_single_item([item1, item2, item3, ...])
 
 **Additional Parameters:**
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `mode` | `str` | `"thread"` | Parallelization mode: `"thread"`, `"process"`, `"async"`, `"async_process"` |
-| `workers` | `int` | `4` | Number of parallel workers |
-| `ordered` | `bool` | `True` | Preserve input order in results |
-| `progress` | `bool` | `True` | Show progress bar |
-| `timeout` | `Optional[float]` | `None` | Timeout per item (seconds) |
-| `chunk_size` | `Optional[int]` | `None` | Items per worker batch |
+| Parameter    | Type              | Default    | Description                                                                 |
+| ------------ | ----------------- | ---------- | --------------------------------------------------------------------------- |
+| `mode`       | `str`             | `"thread"` | Parallelization mode: `"thread"`, `"process"`, `"async"`, `"async_process"` |
+| `workers`    | `int`             | `4`        | Number of parallel workers                                                  |
+| `ordered`    | `bool`            | `True`     | Preserve input order in results                                             |
+| `progress`   | `bool`            | `True`     | Show progress bar                                                           |
+| `timeout`    | `Optional[float]` | `None`     | Timeout per item (seconds)                                                  |
+| `chunk_size` | `Optional[int]`   | `None`     | Items per worker batch                                                      |
 
 ## Exception Classes
 
@@ -168,12 +168,12 @@ except AllFailedError as e:
 
 Supported through the `twat-cache` library:
 
-| Backend | Description | Use Case |
-|---------|-------------|----------|
-| `"memory"` | In-memory cache (default) | Fast access, single process |
-| `"disk"` | Disk-based cache | Persistent across restarts |
-| `"redis"` | Redis backend | Shared across processes/instances |
-| `"sqlite"` | SQLite-based cache | Persistent, embedded database |
+| Backend    | Description               | Use Case                          |
+| ---------- | ------------------------- | --------------------------------- |
+| `"memory"` | In-memory cache (default) | Fast access, single process       |
+| `"disk"`   | Disk-based cache          | Persistent across restarts        |
+| `"redis"`  | Redis backend             | Shared across processes/instances |
+| `"sqlite"` | SQLite-based cache        | Persistent, embedded database     |
 
 ### Cache Configuration
 
@@ -241,6 +241,7 @@ def io_bound_task(item):
 ```
 
 **Characteristics:**
+
 - Shared memory space
 - Good for I/O-bound operations
 - Limited by GIL for CPU-bound tasks
@@ -259,6 +260,7 @@ def cpu_bound_task(item):
 ```
 
 **Characteristics:**
+
 - Separate memory spaces
 - No GIL limitations
 - Good for CPU-bound operations
@@ -279,6 +281,7 @@ async def async_io_task(item):
 ```
 
 **Characteristics:**
+
 - Single-threaded, event-driven
 - Very high concurrency
 - Excellent for I/O-bound async operations
@@ -298,6 +301,7 @@ async def async_cpu_task(item):
 ```
 
 **Characteristics:**
+
 - Async functions in separate processes
 - Good for mixed I/O + CPU workloads
 - Requires `opero[aiomultiprocess]`
@@ -337,10 +341,11 @@ def selective_retry_function():
 ### Retry Decision Logic
 
 The retry mechanism considers:
+
 1. Number of attempts remaining
-2. Exception type (must match `retry_on`)
-3. Backoff delay calculation
-4. Maximum delay limits
+1. Exception type (must match `retry_on`)
+1. Backoff delay calculation
+1. Maximum delay limits
 
 ## Rate Limiting
 
@@ -407,10 +412,10 @@ result = api_call_with_fallback(
 ### Fallback Execution Order
 
 1. Try with first value in fallback parameter list
-2. If fails, try with second value (for same retry attempt)
-3. Continue through all fallback values
-4. If all fallback values fail, that counts as one retry attempt
-5. Repeat the entire process for subsequent retry attempts
+1. If fails, try with second value (for same retry attempt)
+1. Continue through all fallback values
+1. If all fallback values fail, that counts as one retry attempt
+1. Repeat the entire process for subsequent retry attempts
 
 ## Utility Functions
 
@@ -605,8 +610,8 @@ def redis_operation(r: redis.Redis, key: str, value: str):
 Now that you understand Opero's API:
 
 1. **[Core Components](core.md)** - Detailed implementation documentation
-2. **[Utilities](utils.md)** - Helper functions and troubleshooting
-3. **[Best Practices](../guide/best-practices.md)** - Production patterns and strategies
+1. **[Utilities](utils.md)** - Helper functions and troubleshooting
+1. **[Best Practices](../guide/best-practices.md)** - Production patterns and strategies
 
 ## API Quick Reference
 

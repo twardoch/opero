@@ -901,8 +901,8 @@ These utilities help you get the most out of Opero in development, testing, and 
 You've now mastered Opero's complete API and utilities. Consider:
 
 1. **[Best Practices](../guide/best-practices.md)** - Production patterns and optimization
-2. **[Advanced Features](../guide/advanced-features.md)** - Complex patterns and custom implementations
-3. **Contributing** - Help improve Opero
+1. **[Advanced Features](../guide/advanced-features.md)** - Complex patterns and custom implementations
+1. **Contributing** - Help improve Opero
 
 ## Utility Quick Reference
 

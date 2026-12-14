@@ -38,12 +38,12 @@ def your_function(args):
 
 ### Essential Parameters
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `retries` | `int` | `3` | Number of retry attempts |
-| `cache` | `bool` | `False` | Enable result caching |
-| `rate_limit` | `float` | `None` | Max calls per second |
-| `arg_fallback` | `str` | `None` | Parameter name for fallbacks |
+| Parameter      | Type    | Default | Description                  |
+| -------------- | ------- | ------- | ---------------------------- |
+| `retries`      | `int`   | `3`     | Number of retry attempts     |
+| `cache`        | `bool`  | `False` | Enable result caching        |
+| `rate_limit`   | `float` | `None`  | Max calls per second         |
+| `arg_fallback` | `str`   | `None`  | Parameter name for fallbacks |
 
 ### Comprehensive Example
 
@@ -544,9 +544,9 @@ def timed_function(x):
 ### Configuration Best Practices
 
 1. **Start conservative** - Low retries and short cache TTLs initially
-2. **Profile first** - Measure performance before optimizing
-3. **Environment-specific** - Different configs for dev/staging/prod
-4. **Document decisions** - Explain your configuration choices
+1. **Profile first** - Measure performance before optimizing
+1. **Environment-specific** - Different configs for dev/staging/prod
+1. **Document decisions** - Explain your configuration choices
 
 ### Code Organization
 
@@ -595,8 +595,8 @@ logger.info(f"Function succeeded after resilience mechanisms")
 Now that you understand basic usage:
 
 1. **[Advanced Features](advanced-features.md)** - Complex patterns and custom implementations
-2. **[Best Practices](best-practices.md)** - Production-ready code and patterns
-3. **[API Reference](../api/overview.md)** - Complete technical documentation
+1. **[Best Practices](best-practices.md)** - Production-ready code and patterns
+1. **[API Reference](../api/overview.md)** - Complete technical documentation
 
 ## Common Patterns Quick Reference
 

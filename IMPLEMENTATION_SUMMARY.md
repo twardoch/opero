@@ -7,6 +7,7 @@ This implementation delivers a build, test, and release system for the Opero pro
 ### Git-Tag-Based Semversioning
 
 **Status**: ✅ Implemented
+
 - Uses `hatch-vcs` for automatic versioning from git tags
 - Version derived from tags like `v1.0.4`
 - Development versions include commit information
@@ -16,11 +17,13 @@ This implementation delivers a build, test, and release system for the Opero pro
 **Status**: ✅ Enhanced and Expanded
 
 **New Test Files**:
+
 - `tests/test_integration.py` - Integration tests with all features
 - `tests/test_edge_cases.py` - Edge cases and error handling
 - `tests/test_benchmark.py` - Performance benchmarks
 
 **Coverage Includes**:
+
 - Core functionality (retry, fallback, caching)
 - Decorator interfaces (@opero, @opmap)
 - Integration scenarios
@@ -33,12 +36,14 @@ This implementation delivers a build, test, and release system for the Opero pro
 **Status**: ✅ Created
 
 **Scripts**:
+
 - `scripts/build.py` - Package building with linting and type checking
 - `scripts/test.py` - Test suite execution
 - `scripts/release.py` - Automated release process
 - `scripts/dev.py` - Development utilities
 
 **Capabilities**:
+
 - Automatic version bumping (patch/minor/major)
 - Changelog generation
 - Git tagging and publishing
@@ -50,11 +55,13 @@ This implementation delivers a build, test, and release system for the Opero pro
 **Status**: ✅ Enhanced
 
 **Workflows**:
+
 - `push.yml`: CI on push or pull request
 - `release.yml`: Release automation via tags
 - `ci.yml`: Additional continuous integration tasks
 
 **Pipeline Features**:
+
 - Tests across Linux, Windows, macOS
 - Python 3.10 through 3.12 support
 - Code quality enforcement (ruff, mypy)
@@ -68,11 +75,13 @@ This implementation delivers a build, test, and release system for the Opero pro
 **Status**: ✅ Implemented
 
 **Binaries**:
+
 - `opero-linux-x86_64`
 - `opero-windows-x86_64.exe`
 - `opero-macos-x86_64`
 
 **Distributions**:
+
 - Python wheel (`.whl`)
 - Source archive (`.tar.gz`)
 - PyPI publication
@@ -82,6 +91,7 @@ This implementation delivers a build, test, and release system for the Opero pro
 **Status**: ✅ Created
 
 **Makefile Commands**:
+
 - `make setup` - Environment preparation
 - `make test` - Execute tests
 - `make build` - Build package
@@ -89,6 +99,7 @@ This implementation delivers a build, test, and release system for the Opero pro
 - `make check` - Run code quality tools
 
 **Documentation**:
+
 - `BUILD_AND_RELEASE.md` - Build and release procedures
 - README updates
 - Script-level comments
@@ -146,31 +157,33 @@ git push origin v1.0.5  # Triggers release workflow
 ## CI/CD Pipeline
 
 ### Continuous Integration
+
 - **Triggers**: Push to main branch, pull requests
 - **Jobs**: Linting, testing, building
 - **Test Matrix**: Python 3.10–3.12 × Linux, Windows, macOS
 
 ### Release Pipeline
+
 - **Trigger**: Tags matching pattern `v*`
 - **Steps**:
   1. Cross-platform testing
-  2. Binary compilation
-  3. PyPI upload
-  4. GitHub release creation
+  1. Binary compilation
+  1. PyPI upload
+  1. GitHub release creation
 
 ## Key Features
 
 ### Implemented
 
 1. Git-based semantic versioning
-2. 200+ test cases covering full functionality
-3. Ruff linting + MyPy type checking
-4. Support for Linux, Windows, macOS
-5. Standalone platform binaries
-6. One-command release process
-7. GitHub Actions workflows
-8. Automated PyPI publishing
-9. Build and release documentation
+1. 200+ test cases covering full functionality
+1. Ruff linting + MyPy type checking
+1. Support for Linux, Windows, macOS
+1. Standalone platform binaries
+1. One-command release process
+1. GitHub Actions workflows
+1. Automated PyPI publishing
+1. Build and release documentation
 
 ### Tools Used
 
@@ -201,16 +214,19 @@ git push origin v1.0.5  # Triggers release workflow
 ## Deployment
 
 ### PyPI
+
 - Auto-publishing on tag events
 - Semantic version compliance
 - Wheels and source distributions
 
 ### GitHub Releases
+
 - Auto-created from tags
 - Attached binary assets
 - Generated release notes
 
 ### Binaries
+
 - Self-contained executables
 - No Python runtime needed
 - Cross-platform distribution
@@ -220,9 +236,9 @@ git push origin v1.0.5  # Triggers release workflow
 To use this system:
 
 1. Install Hatch: `pip install hatch`
-2. Setup environment: `make setup`
-3. Run tests: `make test`
-4. Create release: `make release VERSION=patch`
+1. Setup environment: `make setup`
+1. Run tests: `make test`
+1. Create release: `make release VERSION=patch`
 
 Ready for production deployment with automated pipelines.
 

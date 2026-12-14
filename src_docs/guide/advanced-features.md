@@ -535,4 +535,4 @@ def monitored_function(data):
 
 - Review [Best Practices](best-practices.md) for production deployment
 - Explore the [API Reference](../api/overview.md) for complete details
-- Check [Development Guide](../development/contributing
+- Check \[Development Guide\](../development/contributing

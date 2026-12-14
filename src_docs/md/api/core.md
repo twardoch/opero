@@ -967,17 +967,17 @@ print(analyze_function(example_function))
 Continue with:
 
 1. **[Utilities](utils.md)** - Helper functions and troubleshooting tools
-2. **[Best Practices](../guide/best-practices.md)** - Production patterns and optimization strategies
+1. **[Best Practices](../guide/best-practices.md)** - Production patterns and optimization strategies
 
 ## Architecture Summary
 
 Opero's layered architecture:
 
 1. **Configuration Validation** - Ensures valid parameters
-2. **Decorator Composition** - Stacks resilience mechanisms
-3. **Execution Flow** - Cache → Rate Limit → Retry → Fallback → Function
-4. **Error Handling** - Comprehensive error tracking
-5. **Parallel Processing** - Efficient distribution across workers
-6. **Performance Optimization** - Adaptive configuration and memory management
+1. **Decorator Composition** - Stacks resilience mechanisms
+1. **Execution Flow** - Cache → Rate Limit → Retry → Fallback → Function
+1. **Error Handling** - Comprehensive error tracking
+1. **Parallel Processing** - Efficient distribution across workers
+1. **Performance Optimization** - Adaptive configuration and memory management
 
 This modular design lets you choose exactly the resilience mechanisms you need while maintaining performance and reliability.

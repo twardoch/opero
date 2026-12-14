@@ -6,7 +6,7 @@ This module provides utility functions for logging, async operations, and other 
 
 ### configure_logging
 
-```python
+````python
 def configure_logging(
     level: int = logging.INFO,
     format: str = "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
@@ -42,11 +42,11 @@ def configure_logging(
         logger = configure_logging(handlers=[file_handler])
         ```
     """
-```
+````
 
 ### get_logger
 
-```python
+````python
 def get_logger(name: str | None = None) -> logging.Logger:
     """
     Get a logger instance.
@@ -68,11 +68,11 @@ def get_logger(name: str | None = None) -> logging.Logger:
         root_logger = get_logger()
         ```
     """
-```
+````
 
 ### logger
 
-```python
+````python
 logger: logging.Logger
 """
 Pre-configured logger instance for Opero.
@@ -88,13 +88,13 @@ Example:
     logger.error("An error occurred", exc_info=True)
     ```
 """
-```
+````
 
 ## Async Utilities
 
 ### is_async_function
 
-```python
+````python
 def is_async_function(func: Callable) -> bool:
     """
     Check if a function is async (coroutine function).
@@ -117,11 +117,11 @@ def is_async_function(func: Callable) -> bool:
         print(is_async_function(sync_func))   # False
         ```
     """
-```
+````
 
 ### ensure_async
 
-```python
+````python
 def ensure_async(func: Callable[..., T]) -> Callable[..., Awaitable[T]]:
     """
     Convert a sync function to async if needed.
@@ -143,11 +143,11 @@ def ensure_async(func: Callable[..., T]) -> Callable[..., Awaitable[T]]:
         result = await async_version(5)  # Returns 10
         ```
     """
-```
+````
 
 ### run_async
 
-```python
+````python
 def run_async(coro: Coroutine[Any, Any, T]) -> T:
     """
     Run an async coroutine in a sync context.
@@ -173,13 +173,13 @@ def run_async(coro: Coroutine[Any, Any, T]) -> T:
         This function handles event loop creation and cleanup properly,
         avoiding common pitfalls with asyncio.run() in nested contexts.
     """
-```
+````
 
 ## Cache Utilities
 
 ### clear_cache
 
-```python
+````python
 def clear_cache(
     namespace: str | None = None,
     backend: str | None = None
@@ -205,11 +205,11 @@ def clear_cache(
         clear_cache(backend="redis")
         ```
     """
-```
+````
 
 ### get_cache_context
 
-```python
+````python
 def get_cache_context(
     backend: str = "memory",
     namespace: str = "opero",
@@ -239,7 +239,7 @@ def get_cache_context(
         cache.delete("key")
         ```
     """
-```
+````
 
 ## Type Utilities
 
@@ -269,7 +269,7 @@ Used in decorator signatures to preserve function types.
 
 ### compose_decorators
 
-```python
+````python
 def compose_decorators(*decorators: Callable) -> Callable:
     """
     Compose multiple decorators into a single decorator.
@@ -301,11 +301,11 @@ def compose_decorators(*decorators: Callable) -> Callable:
         This is primarily used internally by Opero to combine
         cache, retry, rate limit, and fallback decorators.
     """
-```
+````
 
 ### normalize_exceptions
 
-```python
+````python
 def normalize_exceptions(
     exceptions: Exception | type[Exception] | tuple[type[Exception], ...]
 ) -> tuple[type[Exception], ...]:
@@ -326,13 +326,13 @@ def normalize_exceptions(
         normalize_exceptions(ValueError())  # instance
         ```
     """
-```
+````
 
 ## Environment Utilities
 
 ### get_env_bool
 
-```python
+````python
 def get_env_bool(key: str, default: bool = False) -> bool:
     """
     Get boolean value from environment variable.
@@ -356,11 +356,11 @@ def get_env_bool(key: str, default: bool = False) -> bool:
     Note:
         Recognizes: true/false, yes/no, 1/0, on/off (case-insensitive)
     """
-```
+````
 
 ### get_env_int
 
-```python
+````python
 def get_env_int(key: str, default: int = 0) -> int:
     """
     Get integer value from environment variable.
@@ -381,7 +381,7 @@ def get_env_int(key: str, default: int = 0) -> int:
         timeout = get_env_int("OPERO_TIMEOUT", default=30)  # 30
         ```
     """
-```
+````
 
 ## Usage Examples
 

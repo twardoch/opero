@@ -5,11 +5,9 @@ site_url: https://twardoch.github.io/opero/
 repo_url: https://github.com/twardoch/opero
 repo_name: twardoch/opero
 edit_uri: edit/main/src_docs/
-
 # Build settings
 docs_dir: md
 site_dir: ../docs
-
 # Theme configuration
 theme:
   name: material
@@ -31,11 +29,9 @@ theme:
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
-  
   font:
     text: Roboto
     code: Roboto Mono
-  
   features:
     - navigation.tabs
     - navigation.tabs.sticky
@@ -54,7 +50,6 @@ theme:
     - content.action.view
     - toc.follow
     - toc.integrate
-  
   icon:
     repo: fontawesome/brands/github
     edit: material/pencil
@@ -72,7 +67,6 @@ theme:
       bug: octicons/bug-16
       example: octicons/beaker-16
       quote: octicons/quote-16
-
 # Extensions
 markdown_extensions:
   # Python Markdown
@@ -86,7 +80,6 @@ markdown_extensions:
   - toc:
       permalink: true
       title: Page contents
-  
   # Python Markdown Extensions
   - pymdownx.arithmatex:
       generic: true
@@ -126,7 +119,6 @@ markdown_extensions:
   - pymdownx.tasklist:
       custom_checkbox: true
   - pymdownx.tilde
-
 # Plugins
 plugins:
   - search:
@@ -143,33 +135,30 @@ plugins:
   - git-committers:
       repository: twardoch/opero
       branch: main
-
 # Navigation structure
 nav:
   - Home: index.md
   - Getting Started:
-    - Installation: getting-started/installation.md
-    - Quick Start: getting-started/quickstart.md
-    - Configuration: getting-started/configuration.md
+      - Installation: getting-started/installation.md
+      - Quick Start: getting-started/quickstart.md
+      - Configuration: getting-started/configuration.md
   - User Guide:
-    - Basic Usage: guide/basic-usage.md
-    - Advanced Features: guide/advanced-features.md
-    - Best Practices: guide/best-practices.md
+      - Basic Usage: guide/basic-usage.md
+      - Advanced Features: guide/advanced-features.md
+      - Best Practices: guide/best-practices.md
   - API Reference:
-    - Overview: api/overview.md
-    - Core Components: api/core.md
-    - Utilities: api/utils.md
+      - Overview: api/overview.md
+      - Core Components: api/core.md
+      - Utilities: api/utils.md
   - Development:
-    - Contributing: development/contributing.md
-    - Testing: development/testing.md
-    - Changelog: development/changelog.md
-
+      - Contributing: development/contributing.md
+      - Testing: development/testing.md
+      - Changelog: development/changelog.md
 # Extra configuration
 extra:
   version:
     provider: mike
     default: latest
-  
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/twardoch/opero
@@ -177,7 +166,6 @@ extra:
     - icon: fontawesome/brands/python
       link: https://pypi.org/project/opero/
       name: PyPI Package
-  
   analytics:
     feedback:
       title: Was this page helpful?
@@ -191,8 +179,6 @@ extra:
           name: This page could be improved
           data: 0
           note: >-
-            Thanks for your feedback! Help us improve this page by
-            <a href="https://github.com/twardoch/opero/issues/new/?title=[Docs Feedback] {title} - {url}" target="_blank" rel="noopener">creating an issue</a>.
-
+            Thanks for your feedback! Help us improve this page by <a href="https://github.com/twardoch/opero/issues/new/?title=[Docs Feedback] {title} - {url}" target="_blank" rel="noopener">creating an issue</a>.
 # Copyright
 copyright: Copyright &copy; 2024 Adam Twardoch

@@ -20,7 +20,7 @@ Thanks for considering a contribution to Opero. Here's how to get started.
    cd opero
    ```
 
-2. **Install Hatch**
+1. **Install Hatch**
 
    [Hatch](https://hatch.pypa.io/) manages the project:
 
@@ -28,7 +28,7 @@ Thanks for considering a contribution to Opero. Here's how to get started.
    pip install hatch
    ```
 
-3. **Set Up Environment**
+1. **Set Up Environment**
 
    ```bash
    hatch shell
@@ -36,7 +36,7 @@ Thanks for considering a contribution to Opero. Here's how to get started.
 
    This creates and activates a virtual environment with Opero installed in editable mode.
 
-4. **Install Pre-commit Hooks**
+1. **Install Pre-commit Hooks**
 
    ```bash
    pre-commit install
@@ -91,9 +91,10 @@ hatch run lint:typing
 ### 5. Update Documentation
 
 If you changed the public API:
+
 1. Update docstrings
-2. Edit relevant files in `src_docs/`
-3. Build docs locally:
+1. Edit relevant files in `src_docs/`
+1. Build docs locally:
    ```bash
    mkdocs serve
    # Check http://localhost:8000
@@ -107,6 +108,7 @@ git commit -m "feat: add support for custom retry predicates"
 ```
 
 Use conventional commits:
+
 - `feat:` New feature
 - `fix:` Bug fix
 - `docs:` Documentation changes
@@ -273,7 +275,7 @@ def sample_data():
 
 Use Google-style docstrings:
 
-```python
+````python
 def complex_function(
     param1: str,
     param2: Optional[int] = None,
@@ -319,15 +321,16 @@ def complex_function(
         simple_function: For basic use cases
         async_function: For async version
     """
-```
+````
 
 ### API Documentation
 
 When adding new features:
+
 1. Update relevant `.md` files in `src_docs/`
-2. Add examples to docstrings
-3. Update the API reference
-4. Add to changelog
+1. Add examples to docstrings
+1. Update the API reference
+1. Add to changelog
 
 ## Pull Request Process
 
@@ -368,20 +371,20 @@ Brief description of changes
 ### Review Process
 
 1. Automated checks pass
-2. Maintainer review required
-3. Feedback addressed
-4. Final approval
-5. Squash and merge
+1. Maintainer review required
+1. Feedback addressed
+1. Final approval
+1. Squash and merge
 
 ## Release Process
 
 Releases are automated via GitHub Actions:
 
 1. Update version in `pyproject.toml`
-2. Update CHANGELOG.md
-3. Create and push tag: `git tag v0.3.0`
-4. Push tags: `git push --tags`
-5. GitHub Action builds and publishes to PyPI
+1. Update CHANGELOG.md
+1. Create and push tag: `git tag v0.3.0`
+1. Push tags: `git push --tags`
+1. GitHub Action builds and publishes to PyPI
 
 ## Getting Help
 
@@ -397,6 +400,7 @@ This project follows a Contributor Code of Conduct. By participating, you agree 
 ## Recognition
 
 Contributors appear in:
+
 - CHANGELOG.md
 - GitHub contributors page
 - Release notes

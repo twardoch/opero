@@ -42,21 +42,21 @@ results = process_item(items_list)
 
 ### Resilience Mechanisms
 
-| Component | Description | Key Parameters |
-|-----------|-------------|----------------|
-| **Retry** | Automatic retry with backoff | `retries`, `backoff_factor`, `retry_on` |
-| **Cache** | Result caching | `cache`, `cache_ttl`, `cache_backend` |
-| **Rate Limiting** | Request rate control | `rate_limit` |
-| **Fallback** | Parameter-based fallbacks | `arg_fallback` |
+| Component         | Description                  | Key Parameters                          |
+| ----------------- | ---------------------------- | --------------------------------------- |
+| **Retry**         | Automatic retry with backoff | `retries`, `backoff_factor`, `retry_on` |
+| **Cache**         | Result caching               | `cache`, `cache_ttl`, `cache_backend`   |
+| **Rate Limiting** | Request rate control         | `rate_limit`                            |
+| **Fallback**      | Parameter-based fallbacks    | `arg_fallback`                          |
 
 ### Parallel Processing
 
-| Mode | Description | Best For |
-|------|-------------|----------|
-| `thread` | ThreadPoolExecutor | I/O-bound tasks |
-| `process` | ProcessPoolExecutor | CPU-bound tasks |
-| `async` | AsyncIO concurrency | Async I/O operations |
-| `async_process` | Async in processes | CPU + async I/O |
+| Mode            | Description         | Best For             |
+| --------------- | ------------------- | -------------------- |
+| `thread`        | ThreadPoolExecutor  | I/O-bound tasks      |
+| `process`       | ProcessPoolExecutor | CPU-bound tasks      |
+| `async`         | AsyncIO concurrency | Async I/O operations |
+| `async_process` | Async in processes  | CPU + async I/O      |
 
 ## Exception Hierarchy
 
@@ -117,27 +117,27 @@ def opero(
 
 ### Common Parameters
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `retries` | `int` | `3` | Number of retry attempts |
-| `backoff_factor` | `float` | `1.5` | Exponential backoff multiplier |
-| `min_delay` | `float` | `0.1` | Minimum retry delay (seconds) |
-| `max_delay` | `float` | `30.0` | Maximum retry delay (seconds) |
-| `retry_on` | `tuple[Exception, ...]` | `(Exception,)` | Exceptions to retry |
-| `cache` | `bool` | `False` | Enable caching |
-| `cache_ttl` | `int \| None` | `None` | Cache TTL in seconds |
-| `cache_backend` | `str` | `"memory"` | Cache backend type |
-| `rate_limit` | `float \| None` | `None` | Max calls per second |
-| `arg_fallback` | `str \| None` | `None` | Parameter name for fallbacks |
+| Parameter        | Type                    | Default        | Description                    |
+| ---------------- | ----------------------- | -------------- | ------------------------------ |
+| `retries`        | `int`                   | `3`            | Number of retry attempts       |
+| `backoff_factor` | `float`                 | `1.5`          | Exponential backoff multiplier |
+| `min_delay`      | `float`                 | `0.1`          | Minimum retry delay (seconds)  |
+| `max_delay`      | `float`                 | `30.0`         | Maximum retry delay (seconds)  |
+| `retry_on`       | `tuple[Exception, ...]` | `(Exception,)` | Exceptions to retry            |
+| `cache`          | `bool`                  | `False`        | Enable caching                 |
+| `cache_ttl`      | `int \| None`           | `None`         | Cache TTL in seconds           |
+| `cache_backend`  | `str`                   | `"memory"`     | Cache backend type             |
+| `rate_limit`     | `float \| None`         | `None`         | Max calls per second           |
+| `arg_fallback`   | `str \| None`           | `None`         | Parameter name for fallbacks   |
 
 ### @opmap Additional Parameters
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `mode` | `str` | `"process"` | Concurrency mode |
-| `workers` | `int` | `4` | Number of workers |
-| `ordered` | `bool` | `True` | Preserve input order |
-| `progress` | `bool` | `True` | Show progress bar |
+| Parameter  | Type   | Default     | Description          |
+| ---------- | ------ | ----------- | -------------------- |
+| `mode`     | `str`  | `"process"` | Concurrency mode     |
+| `workers`  | `int`  | `4`         | Number of workers    |
+| `ordered`  | `bool` | `True`      | Preserve input order |
+| `progress` | `bool` | `True`      | Show progress bar    |
 
 ## Advanced Features
 
@@ -205,16 +205,16 @@ def process_task(data):
 ## Performance Considerations
 
 1. **Decorator Overhead**: ~0.1ms per call without features enabled
-2. **Cache Lookup**: O(1) for memory cache, network latency for Redis
-3. **Rate Limiting**: Minimal overhead, uses async primitives
-4. **Parallel Processing**: Overhead depends on worker pool creation
+1. **Cache Lookup**: O(1) for memory cache, network latency for Redis
+1. **Rate Limiting**: Minimal overhead, uses async primitives
+1. **Parallel Processing**: Overhead depends on worker pool creation
 
 ## Version Compatibility
 
-| Opero Version | Python Version | Key Features |
-|---------------|----------------|--------------|
-| 0.2.x | 3.10+ | Current stable |
-| 0.1.x | 3.8+ | Legacy support |
+| Opero Version | Python Version | Key Features   |
+| ------------- | -------------- | -------------- |
+| 0.2.x         | 3.10+          | Current stable |
+| 0.1.x         | 3.8+           | Legacy support |
 
 ## Next Steps
 

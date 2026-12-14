@@ -43,7 +43,7 @@ asyncio.run(main())
 **What this does:**
 
 - Retries automatically if the API call fails
-- Uses exponential backoff to avoid overwhelming the service  
+- Uses exponential backoff to avoid overwhelming the service
 - Caches results to prevent repeated API calls
 - Rate limits to respect API quotas
 - Keeps the same interface - no changes needed when calling the function
@@ -73,10 +73,11 @@ data = await fetch_data_with_fallback("item123", api_key=keys)
 ```
 
 **Fallback behavior:**
+
 1. First attempt uses `"primary_key"`
-2. If it fails, retry with `"backup_key"`  
-3. If that fails, try `"emergency_key"`
-4. If all keys fail after retries, raise `AllFailedError`
+1. If it fails, retry with `"backup_key"`
+1. If that fails, try `"emergency_key"`
+1. If all keys fail after retries, raise `AllFailedError`
 
 ## Parallel Processing Made Simple
 
@@ -112,6 +113,7 @@ for result in results[:5]:  # Show first 5 results
 ```
 
 **Performance comparison:**
+
 - Sequential: ~1000 seconds
 - With `@opmap`: ~100 seconds (10x faster using 10 workers)
 
@@ -188,30 +190,30 @@ if __name__ == "__main__":
 
 ### Decorators
 
-| Decorator | Purpose | Best For |
-|-----------|---------|----------|
-| `@opero` | Single function resilience | Individual API calls, database queries |
-| `@opmap` | Parallel + resilience | Batch processing, bulk operations |
+| Decorator | Purpose                    | Best For                               |
+| --------- | -------------------------- | -------------------------------------- |
+| `@opero`  | Single function resilience | Individual API calls, database queries |
+| `@opmap`  | Parallel + resilience      | Batch processing, bulk operations      |
 
-### Essential Parameters  
+### Essential Parameters
 
-| Parameter | Purpose | Example |
-|-----------|---------|---------|
-| `retries` | How many times to retry | `retries=3` |
-| `cache` | Enable result caching | `cache=True` |
-| `rate_limit` | Max calls per second | `rate_limit=10.0` |
+| Parameter      | Purpose                        | Example                  |
+| -------------- | ------------------------------ | ------------------------ |
+| `retries`      | How many times to retry        | `retries=3`              |
+| `cache`        | Enable result caching          | `cache=True`             |
+| `rate_limit`   | Max calls per second           | `rate_limit=10.0`        |
 | `arg_fallback` | Parameter to use for fallbacks | `arg_fallback="api_key"` |
-| `mode` | Parallelization mode | `mode="thread"` |
-| `workers` | Number of parallel workers | `workers=10` |
+| `mode`         | Parallelization mode           | `mode="thread"`          |
+| `workers`      | Number of parallel workers     | `workers=10`             |
 
 ### Parallelization Modes
 
-| Mode | Best For | Example Use Case |
-|------|----------|------------------|
-| `"thread"` | I/O-bound tasks | API calls, file downloads |
-| `"process"` | CPU-bound tasks | Data processing, calculations |
-| `"async"` | Async I/O tasks | Many concurrent HTTP requests |
-| `"async_process"` | Async + CPU | Async functions needing CPU isolation |
+| Mode              | Best For        | Example Use Case                      |
+| ----------------- | --------------- | ------------------------------------- |
+| `"thread"`        | I/O-bound tasks | API calls, file downloads             |
+| `"process"`       | CPU-bound tasks | Data processing, calculations         |
+| `"async"`         | Async I/O tasks | Many concurrent HTTP requests         |
+| `"async_process"` | Async + CPU     | Async functions needing CPU isolation |
 
 ## Error Handling
 
@@ -238,9 +240,9 @@ except AllFailedError as e:
 Now explore:
 
 1. **[Configuration](configuration.md)** - Fine-tune Opero's behavior
-2. **[Basic Usage](../guide/basic-usage.md)** - Deep dive into core concepts  
-3. **[Advanced Features](../guide/advanced-features.md)** - Custom caching, complex fallbacks
-4. **[Best Practices](../guide/best-practices.md)** - Production-ready patterns
+1. **[Basic Usage](../guide/basic-usage.md)** - Deep dive into core concepts
+1. **[Advanced Features](../guide/advanced-features.md)** - Custom caching, complex fallbacks
+1. **[Best Practices](../guide/best-practices.md)** - Production-ready patterns
 
 ## Quick Reference
 

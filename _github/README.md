@@ -5,6 +5,7 @@ This directory contains the GitHub Actions workflows for the Opero project.
 ## Workflows
 
 ### `push.yml` - Build & Test
+
 **Triggers:** Push to main, pull requests, manual dispatch
 
 - **Code Quality**: Runs Ruff linting and formatting checks
@@ -13,6 +14,7 @@ This directory contains the GitHub Actions workflows for the Opero project.
 - **Documentation Check**: Validates MkDocs config when docs files change
 
 ### `release.yml` - Release to PyPI
+
 **Triggers:** Version tags (`v*`)
 
 - Builds distribution packages
@@ -20,6 +22,7 @@ This directory contains the GitHub Actions workflows for the Opero project.
 - Creates a GitHub release with uploaded artifacts
 
 ### `docs.yml` - Build and Deploy Documentation
+
 **Triggers:** Push to main, pull requests affecting docs, manual dispatch
 
 - **Build**: Compiles MkDocs documentation from `src_docs/` to `docs/`
@@ -71,17 +74,19 @@ src_docs/
 To enable these workflows:
 
 1. **Move workflow files**
+
    ```bash
    cp -r _github/ .github/
    ```
 
-2. **Enable GitHub Pages**  
+1. **Enable GitHub Pages**\
    Go to repository Settings → Pages → Set source to "GitHub Actions"
 
-3. **Set up secrets** (for releases)  
+1. **Set up secrets** (for releases)\
    Add `PYPI_TOKEN`: your PyPI API token
 
-4. **Test docs locally**
+1. **Test docs locally**
+
    ```bash
    cd src_docs
    pip install mkdocs-material \

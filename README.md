@@ -66,11 +66,11 @@ Caps calls-per-second using `asynciolimiter`. Protects downstream APIs from bein
 
 Maps the decorated function across a list of inputs using `twat-mp`. Modes:
 
-| Mode | Best for |
-|------|---------|
-| `"thread"` | I/O-bound work (HTTP, DB, file) |
-| `"process"` | CPU-bound work |
-| `"async"` | Async I/O functions |
+| Mode              | Best for                              |
+| ----------------- | ------------------------------------- |
+| `"thread"`        | I/O-bound work (HTTP, DB, file)       |
+| `"process"`       | CPU-bound work                        |
+| `"async"`         | Async I/O functions                   |
 | `"async_process"` | Async functions in separate processes |
 
 Failed items are returned as exception objects in the results list rather than stopping the batch.
@@ -106,16 +106,16 @@ configure_logging(level=logging.DEBUG)  # see retries, cache hits, fallbacks
 
 ## Package structure
 
-| Module | Purpose |
-|--------|---------|
-| `decorators/opero.py` | `@opero` — single-call resilience decorator |
+| Module                | Purpose                                        |
+| --------------------- | ---------------------------------------------- |
+| `decorators/opero.py` | `@opero` — single-call resilience decorator    |
 | `decorators/opmap.py` | `@opmap` — batch parallel resilience decorator |
-| `core/retry.py` | Exponential backoff retry via `tenacity` |
-| `core/fallback.py` | Parameter-list fallback cycling |
-| `core/cache.py` | Cache integration via `twat-cache` |
-| `core/rate_limit.py` | Rate limiting via `asynciolimiter` |
-| `concurrency/pool.py` | Parallel executor via `twat-mp` |
-| `exceptions.py` | `OperoError`, `AllFailedError` |
+| `core/retry.py`       | Exponential backoff retry via `tenacity`       |
+| `core/fallback.py`    | Parameter-list fallback cycling                |
+| `core/cache.py`       | Cache integration via `twat-cache`             |
+| `core/rate_limit.py`  | Rate limiting via `asynciolimiter`             |
+| `concurrency/pool.py` | Parallel executor via `twat-mp`                |
+| `exceptions.py`       | `OperoError`, `AllFailedError`                 |
 
 ## Development
 

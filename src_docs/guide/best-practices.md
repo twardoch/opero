@@ -543,12 +543,12 @@ def test_fallback_behavior():
 Key takeaways for production use:
 
 1. **Start simple** and add features incrementally
-2. **Be explicit** about failure modes and exceptions
-3. **Design for idempotency** to enable safe retries
-4. **Monitor everything** with structured logging and metrics
-5. **Plan for degradation** with multiple fallback levels
-6. **Test resilience** mechanisms thoroughly
-7. **Manage resources** properly with cleanup
-8. **Validate inputs** and handle sensitive data carefully
+1. **Be explicit** about failure modes and exceptions
+1. **Design for idempotency** to enable safe retries
+1. **Monitor everything** with structured logging and metrics
+1. **Plan for degradation** with multiple fallback levels
+1. **Test resilience** mechanisms thoroughly
+1. **Manage resources** properly with cleanup
+1. **Validate inputs** and handle sensitive data carefully
 
 Following these practices will help you build robust, scalable applications with Opero.

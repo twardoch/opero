@@ -725,8 +725,8 @@ metrics_thread.start()
 You've now mastered Opero's advanced features. Continue with:
 
 1. **[Best Practices](best-practices.md)** - Production-ready patterns
-2. **[API Reference](../api/overview.md)** - Technical documentation
-3. **[Core Components](../api/core.md)** - Implementation details
+1. **[API Reference](../api/overview.md)** - Technical documentation
+1. **[Core Components](../api/core.md)** - Implementation details
 
 ## Advanced Patterns Quick Reference
 

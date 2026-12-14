@@ -1260,36 +1260,42 @@ def test_with_mocked_api(mock_external_api):
 ### Quick Reference Checklist
 
 **Configuration:**
+
 - Use environment-specific configurations
 - Centralize Opero settings in configuration classes
 - Document configuration choices and rationale
 - Test configurations in staging environment
 
 **Performance:**
+
 - Profile workloads before choosing parallelization mode
-- Use appropriate worker counts based on resource constraints  
+- Use appropriate worker counts based on resource constraints
 - Implement memory-efficient processing for large datasets
 - Use adaptive caching strategies based on access patterns
 
 **Error Handling:**
+
 - Implement comprehensive error tracking and monitoring
 - Use circuit breaker patterns for external dependencies
 - Provide graceful degradation for non-critical failures
 - Log detailed error information for debugging
 
 **Monitoring:**
+
 - Implement health checks for all resilience components
 - Use structured logging for production observability
 - Track key metrics (success rate, retry rate, cache hit rate)
 - Set up alerting for critical failure patterns
 
 **Testing:**
+
 - Test retry mechanisms with controlled failures
 - Verify cache behavior and TTL functionality
 - Test fallback scenarios with mock data
 - Performance test parallel processing configurations
 
 **Production:**
+
 - Use production-optimized configurations
 - Implement comprehensive logging and metrics
 - Set up health monitoring and alerting
@@ -1300,7 +1306,7 @@ def test_with_mocked_api(mock_external_api):
 You're now equipped with production-ready Opero patterns! Continue with:
 
 1. **[API Reference](../api/overview.md)** - Complete technical documentation
-2. **[Core Components](../api/core.md)** - Implementation details and advanced usage
-3. **[Utilities](../api/utils.md)** - Helper functions and troubleshooting guides
+1. **[Core Components](../api/core.md)** - Implementation details and advanced usage
+1. **[Utilities](../api/utils.md)** - Helper functions and troubleshooting guides
 
 Remember: Start simple, measure performance, and gradually add complexity as needed. Opero's power comes from thoughtful application of resilience patterns, not from using every feature at once.

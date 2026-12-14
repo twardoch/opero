@@ -42,6 +42,7 @@ results = process_item(list_of_1000_items)  # Processes all items in parallel
 This documentation is organized into 9 chapters to help you master Opero:
 
 ### Getting Started
+
 Learn the basics and get up and running quickly.
 
 - **[Installation](getting-started/installation.md)** - Install Opero and its optional dependencies
@@ -49,6 +50,7 @@ Learn the basics and get up and running quickly.
 - **[Configuration](getting-started/configuration.md)** - Essential configuration options
 
 ### User Guide
+
 Master Opero's features and best practices.
 
 - **[Basic Usage](guide/basic-usage.md)** - Core concepts and simple examples
@@ -56,6 +58,7 @@ Master Opero's features and best practices.
 - **[Best Practices](guide/best-practices.md)** - Patterns, performance tips, and common pitfalls
 
 ### API Reference
+
 Complete technical reference.
 
 - **[Overview](api/overview.md)** - High-level API overview and design principles
@@ -66,29 +69,30 @@ Complete technical reference.
 
 <div class="grid cards" markdown>
 
--   :material-refresh: **Automatic Retries**  
-    Handle transient failures gracefully with configurable retry strategies and exponential backoff.
+- :material-refresh: **Automatic Retries**\
+  Handle transient failures gracefully with configurable retry strategies and exponential backoff.
 
--   :material-swap-horizontal: **Smart Fallbacks**  
-    Define alternative parameters (like backup API keys) that activate automatically on failure.
+- :material-swap-horizontal: **Smart Fallbacks**\
+  Define alternative parameters (like backup API keys) that activate automatically on failure.
 
--   :material-memory: **Intelligent Caching**  
-    Speed up repeated operations with flexible caching backends and TTL support.
+- :material-memory: **Intelligent Caching**\
+  Speed up repeated operations with flexible caching backends and TTL support.
 
--   :material-speedometer: **Rate Limiting**  
-    Protect external services from overload with built-in rate limiting.
+- :material-speedometer: **Rate Limiting**\
+  Protect external services from overload with built-in rate limiting.
 
--   :material-call-split: **Parallel Processing**  
-    Process data in parallel across threads, processes, or async tasks with a single decorator.
+- :material-call-split: **Parallel Processing**\
+  Process data in parallel across threads, processes, or async tasks with a single decorator.
 
--   :material-language-python: **Type-Safe & Async-First**  
-    Full type hints and native support for both sync and async functions.
+- :material-language-python: **Type-Safe & Async-First**\
+  Full type hints and native support for both sync and async functions.
 
 </div>
 
 ## Why Choose Opero?
 
 ### Simple Yet Powerful
+
 Add enterprise-grade resilience with just a decorator:
 
 ```python
@@ -108,7 +112,7 @@ def process_data(item):
 ### Built for Real-World Challenges
 
 - **API Integration**: Handle rate limits, timeouts, and service failures
-- **Data Processing**: Parallelize CPU-intensive or I/O-bound operations  
+- **Data Processing**: Parallelize CPU-intensive or I/O-bound operations
 - **Web Scraping**: Manage retries, rate limits, and fallback strategies
 - **Microservices**: Add resilience patterns with minimal overhead
 
@@ -139,20 +143,20 @@ results = process_item(list_of_1000_items)
 ### New to Opero?
 
 1. Start with **[Installation](getting-started/installation.md)** to get set up
-2. Follow the **[Quick Start](getting-started/quickstart.md)** guide for your first function
-3. Read **[Basic Usage](guide/basic-usage.md)** to understand core concepts
+1. Follow the **[Quick Start](getting-started/quickstart.md)** guide for your first function
+1. Read **[Basic Usage](guide/basic-usage.md)** to understand core concepts
 
 ### Ready to Go Deeper?
 
 1. Explore **[Advanced Features](guide/advanced-features.md)** for complex scenarios
-2. Review **[Best Practices](guide/best-practices.md)** for production-ready code
-3. Reference the **[API Documentation](api/overview.md)** for complete details
+1. Review **[Best Practices](guide/best-practices.md)** for production-ready code
+1. Reference the **[API Documentation](api/overview.md)** for complete details
 
 ### Contributing or Troubleshooting?
 
 1. Check the **[API Reference](api/core.md)** for implementation details
-2. Browse **[Utilities](api/utils.md)** for helper functions
-3. See development guides in the **Development** section
+1. Browse **[Utilities](api/utils.md)** for helper functions
+1. See development guides in the **Development** section
 
 ## Quick Installation
 
@@ -173,7 +177,7 @@ pip install opero[all]
 ## Community & Support
 
 - **Issues**: [GitHub Issues](https://github.com/twardoch/opero/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/twardoch/opero/discussions)  
+- **Discussions**: [GitHub Discussions](https://github.com/twardoch/opero/discussions)
 - **Source Code**: [GitHub Repository](https://github.com/twardoch/opero)
 - **Package**: [PyPI](https://pypi.org/project/opero/)
 
@@ -181,7 +185,7 @@ pip install opero[all]
 
 Opero is licensed under the MIT License. See [LICENSE](https://github.com/twardoch/opero/blob/main/LICENSE) for details.
 
----
+______________________________________________________________________
 
 <div align="center">
 <strong>Ready to make your Python functions more resilient?</strong><br>

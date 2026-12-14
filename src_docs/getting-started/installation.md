@@ -14,6 +14,7 @@ pip install opero
 ```
 
 This installs the core package with all essential features:
+
 - Retry mechanisms with exponential backoff
 - Parameter-based fallbacks
 - Rate limiting
@@ -33,6 +34,7 @@ pip install opero[pathos]
 ```
 
 Adds [pathos](https://github.com/uqfoundation/pathos) which provides:
+
 - Enhanced pickling via `dill`
 - Support for lambda functions and closures
 - Improved handling of complex objects in multiprocessing
@@ -114,11 +116,13 @@ Installed with extras:
 ## Platform Support
 
 Opero is tested on:
+
 - Linux (Ubuntu 20.04+)
 - macOS (11+)
 - Windows (10+)
 
 With Python versions:
+
 - 3.10, 3.11, 3.12
 - PyPy 3.10
 

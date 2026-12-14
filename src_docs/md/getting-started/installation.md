@@ -4,9 +4,9 @@ Get started with Opero in minutes using pip.
 
 ## Requirements
 
-- **Python**: 3.8 or higher  
-- **Operating System**: Linux, macOS, or Windows  
-- **Dependencies**: Automatically handled by pip  
+- **Python**: 3.8 or higher
+- **Operating System**: Linux, macOS, or Windows
+- **Dependencies**: Automatically handled by pip
 
 ## Basic Installation
 
@@ -18,10 +18,10 @@ pip install opero
 
 This installs the core Opero library with all essential features:
 
-- `@opero` decorator for single function resilience  
-- `@opmap` decorator for parallel processing  
-- Basic retry, fallback, cache, and rate limiting  
-- Thread and process-based parallelization  
+- `@opero` decorator for single function resilience
+- `@opmap` decorator for parallel processing
+- Basic retry, fallback, cache, and rate limiting
+- Thread and process-based parallelization
 
 ## Optional Dependencies
 
@@ -36,9 +36,10 @@ pip install opero[pathos]
 ```
 
 **Benefits:**
-- Serialize closures, lambdas, and class methods  
-- Handle nested functions and complex data structures  
-- More robust process-based parallelization  
+
+- Serialize closures, lambdas, and class methods
+- Handle nested functions and complex data structures
+- More robust process-based parallelization
 
 **Use this when:** Standard multiprocessing fails to pickle your objects.
 
@@ -51,9 +52,10 @@ pip install opero[aiomultiprocess]
 ```
 
 **Benefits:**
-- Run async functions in parallel processes  
-- Combine async I/O with CPU-bound parallelization  
-- Useful for mixed workloads  
+
+- Run async functions in parallel processes
+- Combine async I/O with CPU-bound parallelization
+- Useful for mixed workloads
 
 **Use this when:** You're dealing with CPU-intensive async tasks or need process isolation for async code.
 
@@ -129,25 +131,26 @@ print(result)  # Should print: Opero is working!
 
 Opero's core dependencies (installed automatically):
 
-| Package | Purpose |
-|---------|---------|
-| `twat-cache` | Caching backend |
-| `twat-mp` | Parallel processing engine |
-| `tenacity` | Retry mechanisms |
-| `asynciolimiter` | Rate limiting |
+| Package          | Purpose                    |
+| ---------------- | -------------------------- |
+| `twat-cache`     | Caching backend            |
+| `twat-mp`        | Parallel processing engine |
+| `tenacity`       | Retry mechanisms           |
+| `asynciolimiter` | Rate limiting              |
 
 Optional dependencies:
 
-| Package | Feature | Install Command |
-|---------|---------|----------------|
-| `pathos` | Enhanced multiprocessing | `pip install opero[pathos]` |
-| `aiomultiprocess` | Async multiprocessing | `pip install opero[aiomultiprocess]` |
+| Package           | Feature                  | Install Command                      |
+| ----------------- | ------------------------ | ------------------------------------ |
+| `pathos`          | Enhanced multiprocessing | `pip install opero[pathos]`          |
+| `aiomultiprocess` | Async multiprocessing    | `pip install opero[aiomultiprocess]` |
 
 ## Troubleshooting
 
 ### Common Issues
 
 **ImportError after installation:**
+
 ```bash
 # Confirm correct environment
 which python
@@ -159,12 +162,14 @@ pip install opero
 ```
 
 **Pickling errors with multiprocessing:**
+
 ```bash
 # Install pathos for better serialization
 pip install opero[pathos]
 ```
 
 **Permission errors during install:**
+
 ```bash
 # Try user-local install or use a virtual environment
 pip install --user opero
@@ -173,16 +178,19 @@ pip install --user opero
 ### Platform-Specific Notes
 
 **Windows:**
-- Some features may require Visual C++ Build Tools  
-- WSL recommended for best compatibility  
+
+- Some features may require Visual C++ Build Tools
+- WSL recommended for best compatibility
 
 **macOS:**
-- Xcode Command Line Tools may be required  
-- Install with: `xcode-select --install`  
+
+- Xcode Command Line Tools may be required
+- Install with: `xcode-select --install`
 
 **Linux:**
-- Usually works out of the box  
-- May need build tools: `sudo apt-get install build-essential`  
+
+- Usually works out of the box
+- May need build tools: `sudo apt-get install build-essential`
 
 ## Next Steps
 
@@ -190,21 +198,21 @@ Installation complete!
 
 Now you can:
 
-1. **[Quick Start](quickstart.md)** – Write your first resilient function  
-2. **[Configuration](configuration.md)** – Learn essential configuration options  
-3. **[Basic Usage](../guide/basic-usage.md)** – Explore core concepts  
+1. **[Quick Start](quickstart.md)** – Write your first resilient function
+1. **[Configuration](configuration.md)** – Learn essential configuration options
+1. **[Basic Usage](../guide/basic-usage.md)** – Explore core concepts
 
 ## Version Compatibility
 
-| Opero Version | Python Version | Status |
-|---------------|----------------|--------|
-| 1.x | 3.8+ | ✅ Supported |
-| 0.x | 3.8+ | ⚠️ Legacy |
+| Opero Version | Python Version | Status       |
+| ------------- | -------------- | ------------ |
+| 1.x           | 3.8+           | ✅ Supported |
+| 0.x           | 3.8+           | ⚠️ Legacy    |
 
 ## Getting Help
 
 If something goes wrong:
 
-1. Check [GitHub Issues](https://github.com/twardoch/opero/issues)  
-2. Review the [troubleshooting guide](../api/utils.md#troubleshooting)  
-3. Start a [discussion](https://github.com/twardoch/opero/discussions)
+1. Check [GitHub Issues](https://github.com/twardoch/opero/issues)
+1. Review the [troubleshooting guide](../api/utils.md#troubleshooting)
+1. Start a [discussion](https://github.com/twardoch/opero/discussions)

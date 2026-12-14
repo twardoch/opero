@@ -20,6 +20,7 @@ tests/
 ### Test Categories
 
 #### Unit Tests
+
 Test individual components in isolation:
 
 ```python
@@ -42,6 +43,7 @@ def test_retry_with_backoff():
 ```
 
 #### Integration Tests
+
 Test component interactions:
 
 ```python
@@ -64,6 +66,7 @@ def test_opero_with_redis_cache(redis_server):
 ```
 
 #### Benchmark Tests
+
 Measure performance characteristics:
 
 ```python
@@ -372,6 +375,7 @@ def test_memory_usage():
 ### Test Matrix
 
 Tests run on:
+
 - Python versions: 3.10, 3.11, 3.12
 - Operating systems: Ubuntu, macOS, Windows
 - Optional dependencies: with/without pathos, aiomultiprocess

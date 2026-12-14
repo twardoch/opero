@@ -94,8 +94,8 @@ The project uses [hatch-vcs](https://github.com/ofek/hatch-vcs) for automatic ve
 ### How it works:
 
 1. **Version Source**: The version is automatically derived from git tags
-2. **Version Format**: Tags should follow semantic versioning (e.g., `v1.2.3`)
-3. **Development Versions**: Between releases, versions include commit info (e.g., `1.2.3.dev1+g1234567`)
+1. **Version Format**: Tags should follow semantic versioning (e.g., `v1.2.3`)
+1. **Development Versions**: Between releases, versions include commit info (e.g., `1.2.3.dev1+g1234567`)
 
 ### Current version:
 
@@ -125,12 +125,13 @@ python scripts/release.py major
 ```
 
 The script will:
+
 1. Check that working directory is clean
-2. Run build process (linting, tests, build)
-3. Update CHANGELOG.md
-4. Create git tag
-5. Push to origin
-6. Trigger GitHub Actions for PyPI release
+1. Run build process (linting, tests, build)
+1. Update CHANGELOG.md
+1. Create git tag
+1. Push to origin
+1. Trigger GitHub Actions for PyPI release
 
 ### Manual Release
 
@@ -161,13 +162,15 @@ git push origin v1.2.3
 The project uses GitHub Actions for continuous integration and deployment:
 
 #### 1. `push.yml` - Continuous Integration
+
 - **Triggers**: Push to main, pull requests
-- **Jobs**: 
+- **Jobs**:
   - Code quality checks (ruff)
   - Tests on multiple Python versions
   - Build distribution files
 
 #### 2. `release.yml` - Release Pipeline
+
 - **Triggers**: Git tags matching `v*`
 - **Jobs**:
   - Multi-platform testing (Linux, Windows, macOS)
@@ -178,10 +181,11 @@ The project uses GitHub Actions for continuous integration and deployment:
 ### Artifacts
 
 Each release produces:
+
 - **Python Package**: Published to PyPI
 - **Source Distribution**: `.tar.gz` file
 - **Wheel Distribution**: `.whl` file
-- **Standalone Binaries**: 
+- **Standalone Binaries**:
   - `opero-linux-x86_64`
   - `opero-windows-x86_64.exe`
   - `opero-macos-x86_64`
@@ -222,6 +226,7 @@ hatch run test:test -n auto
 ### Test Coverage
 
 The project aims for >90% test coverage. Coverage reports are generated in multiple formats:
+
 - Terminal output
 - XML report (`coverage.xml`)
 - HTML report (`htmlcov/`)
@@ -244,12 +249,14 @@ hatch build
 ### Build Artifacts
 
 After building, you'll find:
+
 - `dist/opero-*.tar.gz` - Source distribution
 - `dist/opero-*.whl` - Wheel distribution
 
 ### Build Requirements
 
 The build process requires:
+
 - `hatchling` - Build backend
 - `hatch-vcs` - Version control integration
 - `ruff` - Linting and formatting
@@ -260,15 +267,17 @@ The build process requires:
 ### Common Issues
 
 1. **Version not updating**
+
    ```bash
    # Ensure you have git tags
    git tag --list
-   
+
    # Check hatch-vcs configuration
    hatch version
    ```
 
-2. **Tests failing**
+1. **Tests failing**
+
    ```bash
    # Clean and reinstall
    make clean
@@ -276,20 +285,22 @@ The build process requires:
    make test
    ```
 
-3. **Linting errors**
+1. **Linting errors**
+
    ```bash
    # Auto-fix formatting
    make format
-   
+
    # Check remaining issues
    make lint
    ```
 
-4. **Build failures**
+1. **Build failures**
+
    ```bash
    # Clean previous builds
    make clean
-   
+
    # Rebuild
    make build
    ```
@@ -318,26 +329,31 @@ export OPERO_TEST_TIMEOUT=60
 ## Development Best Practices
 
 1. **Always run checks before committing**:
+
    ```bash
    make check
    ```
 
-2. **Use pre-commit hooks**:
+1. **Use pre-commit hooks**:
+
    ```bash
    make install-hooks
    ```
 
-3. **Write tests for new features**:
+1. **Write tests for new features**:
+
    - Add integration tests for new decorators
    - Include edge cases and error conditions
    - Add benchmarks for performance-critical code
 
-4. **Follow semantic versioning**:
+1. **Follow semantic versioning**:
+
    - Patch: Bug fixes
    - Minor: New features, backward compatible
    - Major: Breaking changes
 
-5. **Update documentation**:
+1. **Update documentation**:
+
    - Update README for new features
    - Update CHANGELOG for releases
    - Add docstrings for new functions

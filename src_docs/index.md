@@ -17,23 +17,23 @@ Opero (Latin for "to work" or "to operate") is a Python library that adds resili
 
 <div class="grid cards" markdown>
 
--   :material-refresh: **Automatic Retries**  
-    Configurable retry strategies with exponential backoff.
+- :material-refresh: **Automatic Retries**\
+  Configurable retry strategies with exponential backoff.
 
--   :material-swap-horizontal: **Smart Fallbacks**  
-    Automatically switch to backup parameters on failure.
+- :material-swap-horizontal: **Smart Fallbacks**\
+  Automatically switch to backup parameters on failure.
 
--   :material-memory: **Intelligent Caching**  
-    Cache results with TTL support and multiple backend options.
+- :material-memory: **Intelligent Caching**\
+  Cache results with TTL support and multiple backend options.
 
--   :material-speedometer: **Rate Limiting**  
-    Enforce call frequency limits to protect external services.
+- :material-speedometer: **Rate Limiting**\
+  Enforce call frequency limits to protect external services.
 
--   :material-call-split: **Parallel Processing**  
-    Run tasks across threads, processes, or async workers with one decorator.
+- :material-call-split: **Parallel Processing**\
+  Run tasks across threads, processes, or async workers with one decorator.
 
--   :material-language-python: **Type-Safe & Async-First**  
-    Full type hints. Works with both sync and async functions.
+- :material-language-python: **Type-Safe & Async-First**\
+  Full type hints. Works with both sync and async functions.
 
 </div>
 
@@ -119,17 +119,17 @@ results = process_item(list_of_1000_items)
 
 <div class="grid cards" markdown>
 
--   :material-rocket-launch: **[Getting Started](getting-started/installation.md)**  
-    Install Opero and run your first resilient function
+- :material-rocket-launch: **[Getting Started](getting-started/installation.md)**\
+  Install Opero and run your first resilient function
 
--   :material-book-open-variant: **[User Guide](guide/basic-usage.md)**  
-    Core concepts and best practices
+- :material-book-open-variant: **[User Guide](guide/basic-usage.md)**\
+  Core concepts and best practices
 
--   :material-api: **[API Reference](api/overview.md)**  
-    Complete feature documentation
+- :material-api: **[API Reference](api/overview.md)**\
+  Complete feature documentation
 
--   :material-github: **[GitHub Repository](https://github.com/twardoch/opero)**  
-    Source code and contributions
+- :material-github: **[GitHub Repository](https://github.com/twardoch/opero)**\
+  Source code and contributions
 
 </div>
 
@@ -137,22 +137,22 @@ results = process_item(list_of_1000_items)
 
 ### Resilience Mechanisms
 
-| Feature | Description |
-|---------|------------|
-| **Retries** | Automatic retries with exponential backoff |
-| **Fallbacks** | Switch to alternative parameters on failure |
-| **Rate Limiting** | Prevent API overload |
-| **Caching** | Avoid redundant operations |
-| **Circuit Breaker** | Stop cascading failures (coming soon) |
+| Feature             | Description                                 |
+| ------------------- | ------------------------------------------- |
+| **Retries**         | Automatic retries with exponential backoff  |
+| **Fallbacks**       | Switch to alternative parameters on failure |
+| **Rate Limiting**   | Prevent API overload                        |
+| **Caching**         | Avoid redundant operations                  |
+| **Circuit Breaker** | Stop cascading failures (coming soon)       |
 
 ### Parallel Processing Modes
 
-| Mode | Best For | Description |
-|------|----------|-------------|
-| `thread` | I/O-bound tasks | ThreadPool for network/disk operations |
-| `process` | CPU-bound tasks | ProcessPool for computation |
-| `async` | Async I/O | Native asyncio concurrency |
-| `async_process` | Async + CPU | Async functions in separate processes |
+| Mode            | Best For        | Description                            |
+| --------------- | --------------- | -------------------------------------- |
+| `thread`        | I/O-bound tasks | ThreadPool for network/disk operations |
+| `process`       | CPU-bound tasks | ProcessPool for computation            |
+| `async`         | Async I/O       | Native asyncio concurrency             |
+| `async_process` | Async + CPU     | Async functions in separate processes  |
 
 ## Community
 

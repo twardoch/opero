@@ -8,7 +8,6 @@ repo_name: twardoch/opero
 edit_uri: edit/main/src_docs/
 docs_dir: src_docs
 site_dir: docs
-
 theme:
   name: material
   features:
@@ -39,7 +38,6 @@ theme:
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
-
 plugins:
   - search
   - mkdocstrings:
@@ -59,7 +57,6 @@ plugins:
             line_length: 80
   - git-revision-date-localized:
       enable_creation_date: true
-
 markdown_extensions:
   - admonition
   - pymdownx.details
@@ -76,26 +73,24 @@ markdown_extensions:
       permalink: true
   - attr_list
   - md_in_html
-
 nav:
   - Home: index.md
   - Getting Started:
-    - Installation: getting-started/installation.md
-    - Quick Start: getting-started/quickstart.md
-    - Configuration: getting-started/configuration.md
+      - Installation: getting-started/installation.md
+      - Quick Start: getting-started/quickstart.md
+      - Configuration: getting-started/configuration.md
   - User Guide:
-    - Basic Usage: guide/basic-usage.md
-    - Advanced Features: guide/advanced-features.md
-    - Best Practices: guide/best-practices.md
+      - Basic Usage: guide/basic-usage.md
+      - Advanced Features: guide/advanced-features.md
+      - Best Practices: guide/best-practices.md
   - API Reference:
-    - Overview: api/overview.md
-    - Core Classes: api/core.md
-    - Utilities: api/utils.md
+      - Overview: api/overview.md
+      - Core Classes: api/core.md
+      - Utilities: api/utils.md
   - Development:
-    - Contributing: development/contributing.md
-    - Testing: development/testing.md
-    - Changelog: development/changelog.md
-
+      - Contributing: development/contributing.md
+      - Testing: development/testing.md
+      - Changelog: development/changelog.md
 extra:
   social:
     - icon: fontawesome/brands/github
@@ -105,6 +100,5 @@ extra:
     property: !ENV GOOGLE_ANALYTICS_KEY
   version:
     provider: mike
-
-copyright: |
+copyright: |-
   &copy; 2024 Adam Twardoch. Licensed under MIT License.

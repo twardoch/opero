@@ -6,7 +6,7 @@
 
 Main decorator adding resilience mechanisms to functions.
 
-```python
+````python
 def opero(
     retries: int = 3,
     backoff_factor: float = 1.5,
@@ -58,13 +58,13 @@ def opero(
             return requests.post(endpoint[0], json=data)
         ```
     """
-```
+````
 
 ### @opmap Decorator
 
 Decorator combining resilience mechanisms with parallel processing.
 
-```python
+````python
 def opmap(
     mode: Literal["thread", "process", "async", "async_process"] = "process",
     workers: int = 4,
@@ -130,7 +130,7 @@ def opmap(
         results = process_image(image_paths)
         ```
     """
-```
+````
 
 ## Core Functions
 
@@ -263,7 +263,7 @@ class OperoError(RuntimeError):
 
 ### AllFailedError
 
-```python
+````python
 class AllFailedError(OperoError):
     """
     Raised when all retry attempts and fallbacks are exhausted.
@@ -291,7 +291,7 @@ class AllFailedError(OperoError):
             message: Description of the failure.
             errors: List of exceptions from failed attempts.
         """
-```
+````
 
 ## Type Definitions
 

@@ -7,7 +7,7 @@ Opero's configuration options let you fine-tune resilience patterns for your spe
 Opero follows these principles:
 
 - **Sensible defaults** - Works out of the box
-- **Composable options** - Mix features as needed  
+- **Composable options** - Mix features as needed
 - **Environment-aware** - Adapt behavior based on context
 - **Type-safe** - Full type hints for IDE support
 
@@ -33,6 +33,7 @@ async def api_call():
 ```
 
 **Backoff calculation:**
+
 ```
 delay = min(max_delay, min_delay * (backoff_factor ** attempt))
 
@@ -61,8 +62,9 @@ def expensive_operation(item_id: str):
 ```
 
 **Cache backends:**
+
 - `"memory"` - In-memory cache (default, fastest)
-- `"disk"` - Persistent disk cache  
+- `"disk"` - Persistent disk cache
 - `"redis"` - Redis backend (requires Redis server)
 - `"sqlite"` - SQLite-based cache
 
@@ -463,10 +465,10 @@ def test_cache_configuration():
 ### Configuration Guidelines
 
 1. **Start simple** - Use defaults first, then customize
-2. **Profile performance** - Measure before optimizing
-3. **Environment-specific** - Different configs for dev/prod
-4. **Document choices** - Explain why you chose specific values
-5. **Test configurations** - Verify behavior with unit tests
+1. **Profile performance** - Measure before optimizing
+1. **Environment-specific** - Different configs for dev/prod
+1. **Document choices** - Explain why you chose specific values
+1. **Test configurations** - Verify behavior with unit tests
 
 ### Common Patterns
 
@@ -503,6 +505,6 @@ DB_CONFIG = {
 Now that you understand configuration:
 
 1. **[Basic Usage](../guide/basic-usage.md)** - Apply configurations in real scenarios
-2. **[Advanced Features](../guide/advanced-features.md)** - Complex configuration patterns  
-3. **[Best Practices](../guide/best-practices.md)** - Production configuration strategies
-4. **[API Reference](../api/core.md)** - Complete parameter documentation
+1. **[Advanced Features](../guide/advanced-features.md)** - Complex configuration patterns
+1. **[Best Practices](../guide/best-practices.md)** - Production configuration strategies
+1. **[API Reference](../api/core.md)** - Complete parameter documentation
